@@ -38,17 +38,17 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -z "$BASE_SHA" ] || [[ "$BASE_SHA" =~ ^0+$ ]]; then
+          if [ -z "$BASE_SHA" ] || [[ "$BASE_SHA" =~ ^0+$ ]] || ! git cat-file -e "${BASE_SHA}^{commit}" 2>/dev/null; then
             BASE=HEAD
           else
-            BASE=$(git merge-base "$BASE_SHA" HEAD)
+            BASE=$(git merge-base "$BASE_SHA" HEAD 2>/dev/null || echo HEAD)
           fi
           RECOVERY_ARGS=()
           if [ "$(cat VERSION)" = "0.11.2" ]; then
             RECOVERY_ARGS+=(--unpublished-release 0.11.2)
           fi
           python3 scripts/module_versions.py --check --base "$BASE" "${RECOVERY_ARGS[@]}"
-          if ! git diff --quiet "$BASE" -- VERSION; then
+          if [ "$BASE" = "HEAD" ] || ! git diff --quiet "$BASE" -- VERSION; then
             python3 scripts/module_versions.py --check-release
           fi
       - name: boundary contract (strict)
