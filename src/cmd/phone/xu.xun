@@ -1,0 +1,4 @@
+module: cmd/phone
+version: !ver 0.2.12
+xu: !ver 0.20.0
+
