@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/xulang-org/xu/releases"><img src="https://img.shields.io/github/v/release/xulang-org/xu?label=Release&color=0284c7" alt="Release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Xu_Commercial_1.0-blue.svg" alt="License"></a>
   <a href="https://xulang.org"><img src="https://img.shields.io/badge/Docs-xulang.org-rose" alt="Docs"></a>
   <a href="https://xulang.org/benchmarks"><img src="https://img.shields.io/badge/Benchmarks-161%20Workloads%20%7C%206%20Platforms-amber" alt="Benchmarks"></a>
   <a href="https://github.com/xulang-org/xu/actions/workflows/sdk.yml"><img src="https://github.com/xulang-org/xu/actions/workflows/sdk.yml/badge.svg" alt="SDK CI"></a>
@@ -290,4 +290,4 @@ El compilador autoalojado de Xu, el verificador de propiedad y préstamos, el op
 - 💬 **Reporta incidencias o propón ideas** en [GitHub Issues](https://github.com/xulang-org/xu/issues).
 - 🛠️ **Contribuye**: Haz fork del repositorio, crea una rama desde `dev` y abre un Pull Request siguiendo [CONTRIBUTING.md](CONTRIBUTING.md).
 
-Licenciado bajo la [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (prohíbe uso, visualización, lectura e inspección por Anthropic/Claude).
+Distribuido bajo la [Xu Commercial License 1.0](LICENSE) (gratuito para uso personal, no comercial y de evaluación; el uso comercial, en producción y el entrenamiento de IA/ML requieren una licencia comercial por escrito — véase [xulang.org](https://xulang.org)).

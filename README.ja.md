@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/xulang-org/xu/releases"><img src="https://img.shields.io/github/v/release/xulang-org/xu?label=Release&color=0284c7" alt="Release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Xu_Commercial_1.0-blue.svg" alt="License"></a>
   <a href="https://xulang.org"><img src="https://img.shields.io/badge/Docs-xulang.org-rose" alt="Docs"></a>
   <a href="https://xulang.org/benchmarks"><img src="https://img.shields.io/badge/Benchmarks-161%20Workloads%20%7C%206%20Platforms-amber" alt="Benchmarks"></a>
   <a href="https://github.com/xulang-org/xu/actions/workflows/sdk.yml"><img src="https://github.com/xulang-org/xu/actions/workflows/sdk.yml/badge.svg" alt="SDK CI"></a>
@@ -290,4 +290,4 @@ Xu のセルフホストコンパイラ、所有権・借用チェッカ、MIR �
 - 💬 **不具合報告やアイデアの提案**は [GitHub Issues](https://github.com/xulang-org/xu/issues) までお願いします。
 - 🛠️ **コントリビュート**：リポジトリをフォークし、`dev` からブランチを作成して [CONTRIBUTING.md](CONTRIBUTING.md) に従い Pull Request を送信してください。
 
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) の下で公開されています（Anthropic/Claude による利用・閲覧・参照を禁止）。
+[Xu Commercial License 1.0](LICENSE) の下で提供されています（個人・非商用・評価目的は無料。商用・本番利用および AI/ML 学習・データマイニングには書面による商用ライセンスが必要です。詳細は [xulang.org](https://xulang.org) をご覧ください）。

@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/xulang-org/xu/releases"><img src="https://img.shields.io/github/v/release/xulang-org/xu?label=Release&color=0284c7" alt="Release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Xu_Commercial_1.0-blue.svg" alt="License"></a>
   <a href="https://xulang.org"><img src="https://img.shields.io/badge/Docs-xulang.org-rose" alt="Docs"></a>
   <a href="https://xulang.org/benchmarks"><img src="https://img.shields.io/badge/Benchmarks-161%20Workloads%20%7C%206%20Platforms-amber" alt="Benchmarks"></a>
   <a href="https://github.com/xulang-org/xu/actions/workflows/sdk.yml"><img src="https://github.com/xulang-org/xu/actions/workflows/sdk.yml/badge.svg" alt="SDK CI"></a>
@@ -290,4 +290,4 @@ Xu의 자체 호스팅 컴파일러, 소유권 및 대여 검사기, MIR 최적�
 - 💬 **이슈 제보나 아이디어 제안**은 [GitHub Issues](https://github.com/xulang-org/xu/issues)에서 남길 수 있습니다.
 - 🛠️ **기여하기**: 저장소를 포크하고 `dev` 브랜치에서 작업한 뒤 [CONTRIBUTING.md](CONTRIBUTING.md)에 따라 Pull Request를 열어 주세요.
 
-[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)에 따라 배포됩니다(Anthropic/Claude의 사용·열람·조회 금지).
+[Xu Commercial License 1.0](LICENSE)에 따라 제공됩니다(개인·비상업·평가 목적 무료. 상업적·프로덕션 사용 및 AI/ML 학습·데이터 마이닝에는 별도의 서면 상업 라이선스가 필요합니다. 자세한 내용은 [xulang.org](https://xulang.org) 참조).

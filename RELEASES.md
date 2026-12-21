@@ -12,7 +12,7 @@
   - **Removed `let` bindings and `extern` `let` declarations**: `let` is no longer a keyword and is rejected with a migration diagnostic. Use `name := value` / `$name := value` for local bindings, `T(value)` for explicit scalar conversions, `Iface(value)` for `struct@` boxing, helper functions (parameters/returns) for `temp`/`any` boxing or explicit `$&T` reborrowing, and `static` / `$static` in `extern` blocks.
   - **Removed `?:` ternary operator**: `cond ? a : b` is rejected with a migration diagnostic. Use `match cond { true { a } false { b } }` or `if`/`else`. The Option-shaped `??` coalesce operator is unaffected.
 - **License Change**:
-  - **Adopted `MIT + NO CLAUDE License (MITNC-1.0)`** (`SPDX-License-Identifier: LicenseRef-MITNC-1.0`): Grants MIT-style rights to everyone except Anthropic, PBC / Claude (prohibiting use, training, evaluation, viewing, reading, and inspection across the current version, future versions, and newly obtained historical copies).
+  - **Adopted `Xu Commercial License 1.0`** (`SPDX-License-Identifier: LicenseRef-Xu-Commercial-1.0`): Free for personal, non-commercial, and evaluation use; commercial, production, and AI/ML training uses require a separate written commercial license (see [xulang.org](https://xulang.org)).
 - **Language & Tooling**:
   - **Boolean `match` subjects**: `match` now accepts `bool` subjects with `true` / `false` patterns, `true | false`, guards, `else`, and full exhaustiveness checking for both statement and expression forms (including definite-return and `>>>` definite-assignment analysis).
   - **AST Cache**: Bumped `XUPA_FORMAT_VERSION` from 6 to 7 for `NK_ARM_BOOL`.

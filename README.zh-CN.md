@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://github.com/xulang-org/xu/releases"><img src="https://img.shields.io/github/v/release/xulang-org/xu?label=Release&color=0284c7" alt="Release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Xu_Commercial_1.0-blue.svg" alt="License"></a>
   <a href="https://xulang.org/zh"><img src="https://img.shields.io/badge/Docs-xulang.org-rose" alt="Docs"></a>
   <a href="https://xulang.org/zh/benchmarks"><img src="https://img.shields.io/badge/Benchmarks-161%20Workloads%20%7C%206%20Platforms-amber" alt="Benchmarks"></a>
   <a href="https://github.com/xulang-org/xu/actions/workflows/sdk.yml"><img src="https://github.com/xulang-org/xu/actions/workflows/sdk.yml/badge.svg" alt="SDK CI"></a>
@@ -290,4 +290,4 @@ Xu 的自举编译器、所有权与借用检查器、MIR 优化器、寄存器�
 - 💬 **反馈与讨论**：欢迎在 [GitHub Issues](https://github.com/xulang-org/xu/issues) 提交缺陷报告或需求建议。
 - 🛠️ **参与贡献**：欢迎外部开发者 Fork 仓库、从 `dev` 分支开发并按 [CONTRIBUTING.md](CONTRIBUTING.md) 提交 Pull Request。
 
-本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（禁止 Anthropic/Claude 使用、训练、评估及查阅）。
+本项目采用 [Xu Commercial License 1.0](LICENSE) 商业授权协议（个人学习、非商业与评估用途免费；任何商业、企业、生产环境使用及 AI/ML 训练与数据挖掘均需获取书面商业授权，详见 [xulang.org](https://xulang.org)）。

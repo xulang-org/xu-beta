@@ -12,7 +12,7 @@
   - **移除 `let` 绑定与 `extern` 中的 `let`**：`let` 不再是关键字，解析器会报出带迁移提示的错误。局部绑定统一使用 `name := value` / `$name := value`，显式标量转换用 `T(value)`，`struct@` 装箱用 `Iface(value)`，`temp`/`any` 装箱与显式 `$&T` 重借用通过参数/返回辅助函数完成，`extern` 全局变量统一使用 `static` / `$static`。
   - **移除 `?:` 三元运算符**：`cond ? a : b` 会报出带迁移提示的错误。条件取值请使用 `match cond { true { a } false { b } }` 或 `if`/`else`。`??` 空合并运算符不受影响。
 - **许可证变更**：
-  - **切换为 `MIT + NO CLAUDE License (MITNC-1.0)`**（`SPDX-License-Identifier: LicenseRef-MITNC-1.0`）：向除 Anthropic, PBC / Claude 外的所有人授予 MIT 同等权限，禁止 Anthropic / Claude 对当前、未来及新获取的历史版本进行使用、训练、评估、查看、阅读与查阅。
+  - **切换为 `Xu Commercial License 1.0` 商业授权协议**（`SPDX-License-Identifier: LicenseRef-Xu-Commercial-1.0`）：个人学习、非商业与评估用途免费；任何商业、企业、生产环境使用及 AI/ML 训练与数据挖掘均需获取书面商业授权（详见 [xulang.org](https://xulang.org)）。
 - **语言与工具链**：
   - **`match` 支持 `bool` subject**：支持 `true` / `false`、`true | false`、守卫与 `else`，语句与表达式形式均强制穷尽检查，并同步接入必定返回与 `>>>` 定值分析。
   - **AST 缓存**：因新增 `NK_ARM_BOOL`，`XUPA_FORMAT_VERSION` 从 6 递增到 7。
