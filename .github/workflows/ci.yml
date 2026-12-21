@@ -75,6 +75,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Checkout companion examples
+        uses: actions/checkout@v4
+        with:
+          repository: xulang-org/examples
+          ref: a847b01f6e1103cbabfe0769fa7b6b14dfb7a35b
+          path: .ci/examples
+          persist-credentials: false
+      - name: companion source roots
+        run: echo "XU_EXAMPLES_ROOT=$GITHUB_WORKSPACE/.ci/examples" >> "$GITHUB_ENV"
       - name: Install macOS packaging dependencies
         run: python3 -m pip install Pillow || true
       - name: restore configured hosted seed artifact
